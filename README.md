@@ -4,7 +4,7 @@
 
 **Начало работы в ChatGPT** — установите Mentor из личного каталога и подключите Google Drive. Попробуйте «Хочу за 15 минут разобраться в процентах». Для занятия без сохранения попросите гостевой режим.
 
-[Установка и обновление](onMarketplace/plugins/mentor/docs/INSTALLATION.md) · [Руководство](onMarketplace/plugins/mentor/docs/USER_GUIDE.md) · [Проверки](onMarketplace/plugins/mentor/tests/validation.md) · [Изменения](CHANGELOG.md)
+[Установка и обновление](onMarketplace/plugins/mentor/docs/INSTALLATION.md) · [Руководство](onMarketplace/plugins/mentor/docs/USER_GUIDE.md) · [Готовность к v1.0](onMarketplace/plugins/mentor/tests/release-readiness.md) · [Изменения](CHANGELOG.md)
 
 ## Статус распространения
 

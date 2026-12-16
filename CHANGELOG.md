@@ -1,5 +1,9 @@
 # Изменения ONOV Marketplace
 
+## 16 декабря 2026 года · Проверка выпуска
+
+[Проверка Mentor v1.0](onMarketplace/plugins/mentor/tests/release-readiness.md) выявила незавершённые условия приёмки. Стабильный приватный тег остаётся mentor-v0.10.0.
+
 ## 16 декабря 2026 года · Mentor 0.10.0
 
 Тег mentor-v0.10.0 синхронизирован с приватным GitHub. [DIST-03](onMarketplace/plugins/mentor/tests/distribution.md) пройден.
