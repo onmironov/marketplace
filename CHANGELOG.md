@@ -1,5 +1,9 @@
 # Изменения ONOV Marketplace
 
+## 16 декабря 2026 года · Mentor 0.10.2 · приватный MVP
+
+Версия личного плагина ChatGPT и пакета Codex — 0.10.2. Тег `mentor-v0.10.2`. [Возможности и ограничения](onMarketplace/plugins/mentor/CHANGELOG.md). Публичный доступ остаётся закрытым.
+
 ## 16 декабря 2026 года · Проверка выпуска
 
 [Проверка Mentor v1.0](onMarketplace/plugins/mentor/tests/release-readiness.md) выявила незавершённые условия приёмки. Стабильный приватный тег остаётся mentor-v0.10.0.

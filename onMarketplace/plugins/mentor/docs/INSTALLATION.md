@@ -39,12 +39,12 @@
 
 В приватном зеркале `https://github.com/onmironov/marketplace.git` проверен тег `mentor-v0.10.0` на коммите `8f2f4b4`. [Проверка синхронизации](../tests/distribution.md) не включает установку из публичного каталога. Публичный доступ закрыт. [Настройки](CONFIGURATION.md) · [Руководство](USER_GUIDE.md)
 
-## Проверка тега 0.10.0 в закрытом каталоге
+## Установка MVP 0.10.2 из закрытого каталога
 
 Для проверяющего с доступом GitHub по SSH. В отдельном окружении Codex с пустым CODEX_HOME убедитесь, что Git видит тег через `git ls-remote --tags git@github.com:onmironov/marketplace.git`. Вход через браузер сам по себе не даёт Git доступ к приватному проекту. Не используйте ключ публикации для установки.
 
-1. Добавьте источник командой `codex plugin marketplace add git@github.com:onmironov/marketplace.git --ref mentor-v0.10.0`.
-2. Выполните `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Источник каталога должен быть git с адресом GitHub, версия плагина 0.10.0, installed и enabled равны true. Локальный путь внутри полученного каталога ожидаем.
-3. Проверьте обновление закреплённого источника через `codex plugin marketplace upgrade onov-marketplace --json`. При том же теге ожидается тот же коммит 8f2f4b4. Это не проверка перехода на следующую версию.
+1. Добавьте источник командой `codex plugin marketplace add git@github.com:onmironov/marketplace.git --ref mentor-v0.10.2`.
+2. Выполните `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Источник каталога должен быть git с адресом GitHub, версия плагина 0.10.2, installed и enabled равны true. Локальный путь внутри полученного каталога ожидаем.
+3. Проверьте обновление закреплённого источника через `codex plugin marketplace upgrade onov-marketplace --json`. При том же теге ожидается тот же коммит. Это не проверка перехода на следующую версию.
 
 [Результаты приёмки](../tests/acceptance-0.10.0.md) разделяют установку в Codex и поведение личного плагина в обычном ChatGPT. В кеше исходного тега ссылки на корневую лицензию и правила работают только из полной копии каталога.
