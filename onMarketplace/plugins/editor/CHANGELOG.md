@@ -1,5 +1,9 @@
 # Изменения Editor
 
+## 16 декабря 2026 года · E05
+
+Добавлены [адаптация и перевод](skills/editor/references/modes/language.md), [12 жанров](skills/editor/references/core/genres.md) и [проверки на трёх языках и смешанном материале](tests/languages.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.7.
+
 ## 16 декабря 2026 года · E04
 
 Добавлены [режим «Очеловечить»](skills/editor/references/modes/natural.md), [редакторские источники](skills/editor/references/core/sources.md) и [шесть проверок](tests/natural.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.5.
