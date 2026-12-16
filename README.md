@@ -1,0 +1,13 @@
+# ONOV Marketplace
+
+Каталог учебных плагинов для ChatGPT и Codex. Сейчас доступен приватный выпуск [Mentor 0.10.0](onMarketplace/plugins/mentor/README.md). Он помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
+
+**Начало работы в ChatGPT** — установите Mentor из личного каталога и подключите Google Drive. Попробуйте «Хочу за 15 минут разобраться в процентах». Для занятия без сохранения попросите гостевой режим.
+
+[Установка и обновление](onMarketplace/plugins/mentor/docs/INSTALLATION.md) · [Руководство](onMarketplace/plugins/mentor/docs/USER_GUIDE.md) · [Проверки](onMarketplace/plugins/mentor/tests/validation.md) · [Изменения](CHANGELOG.md)
+
+## Статус распространения
+
+Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Для закрытой проверки выбран GitHub `onmironov/marketplace`. Публичный доступ требует отдельного решения владельца. Исходная версия ведётся в GitLab.
+
+[MIT](LICENSE) распространяется на собственные материалы проекта. Права на учебники, пользовательские файлы и сторонние сервисы остаются у их правообладателей.

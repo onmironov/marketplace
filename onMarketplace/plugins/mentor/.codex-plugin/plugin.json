@@ -1,0 +1,11 @@
+{
+  "name": "mentor",
+  "version": "0.10.0",
+  "description": "Персональный наставник для занятий, проверки понимания и продолжения обучения в обычном чате.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mentor",
+    "shortDescription": "Наставник для занятий",
+    "category": "Education & Research"
+  }
+}

@@ -1,0 +1,21 @@
+# Изменения ONOV Marketplace
+
+## 16 декабря 2026 года · Подготовка зеркала
+
+Подготовлена отдельная история без внутренних ссылок. Согласовано только закрытое назначение GitHub. [Условия проверки](onMarketplace/plugins/mentor/tests/distribution.md).
+
+## 16 декабря 2026 года · Локальная проверка
+
+Описана установка [Mentor 0.10.0](onMarketplace/plugins/mentor/docs/INSTALLATION.md), добавлена [лицензия MIT](LICENSE). Зеркало ещё не опубликовано.
+
+## 16 декабря 2026 года · Структура каталога
+
+Перенесён [Mentor 0.2.1](onMarketplace/plugins/mentor/CHANGELOG.md) в `onMarketplace/plugins/mentor/`. Файл каталога остался в `.agents/plugins/`.
+
+## Приватная проверка · 16 декабря 2026 года
+
+Подготовлена версия [Mentor 0.2.0](onMarketplace/plugins/mentor/CHANGELOG.md) с отдельной упаковкой для личного каталога ChatGPT. Публичной публикации не было.
+
+## Локальная сборка · 16 декабря 2026 года
+
+Добавлен каталог onov-marketplace с одной записью [Mentor 0.1.0](onMarketplace/plugins/mentor/CHANGELOG.md). Установка из публичного зеркала ещё не проверена.
