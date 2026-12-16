@@ -1,5 +1,7 @@
 # Ручная приёмка Mentor
 
+[Приёмка приватного тега 0.10.0 и матрица §16](acceptance-0.10.0.md)
+
 [Локальная приёмка 0.10.0 и сводка всех 55 сценариев](validation.md)
 
 [Основание и 55 сценариев](../docs/SPEC.md) · [Решения](../docs/DECISIONS.md) · [Установка и Drive](distribution.md) · [Хранение и формы](progress.md) · [Первый вход](onboarding.md) · [Приватность](privacy.md) · [Изоляция](isolation.md) · [Knowledge](knowledge.md) · [Границы чтения](edge-cases.md) · [Сценарии](learning.md) · [Время](intensity.md) · [Методика](pedagogy.md) · [Адаптация](adaptation.md) · [Освоение и повторение](assessment.md) · [Восстановление](recovery.md) · [Программы и отчёты](curriculum.md) · [Форматы](personalization.md) · [Практика](experiments.md) · [Достижения](gamification.md)

@@ -11,4 +11,4 @@ Mentor поддерживает изучение темы, объяснение,
 
 [Установка](docs/INSTALLATION.md) · [Настройки](docs/CONFIGURATION.md) · [Примеры и восстановление](docs/USER_GUIDE.md) · [Изменения](CHANGELOG.md)
 
-Приватная версия. [Архитектура](docs/ARCHITECTURE.md) · [Спецификация](docs/SPEC.md) · [Решения](docs/DECISIONS.md) · [План](docs/ROADMAP.md) · [Результаты проверок](tests/validation.md) · [MIT](../../../LICENSE)
+Приватная версия. [Архитектура](docs/ARCHITECTURE.md) · [Спецификация](docs/SPEC.md) · [Решения](docs/DECISIONS.md) · [План](docs/ROADMAP.md) · [Приёмка 0.10.0](tests/acceptance-0.10.0.md) · [MIT](LICENSE)
