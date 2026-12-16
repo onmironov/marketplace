@@ -24,8 +24,8 @@
 
 | Проверка | Что описано OpenAI | ChatGPT | Codex в ChatGPT |
 |---|---|---|---|
-| Локальная установка и активация | [Источник из репозитория в настольном клиенте](https://developers.openai.com/plugins/build/plugins) | Выбор PASS, контрольный ответ FAIL | PASS · CLI и новый диалог |
-| Поиск и чтение Google Drive | Контрольное слово в синтетическом Markdown | PASS · независимо от активации | PASS |
+| Локальная установка и активация | [Источник из репозитория в настольном клиенте](https://developers.openai.com/plugins/build/plugins) | Выбор PASS, подтверждение запуска FAIL | PASS · CLI и новый диалог |
+| Поиск и чтение Google Drive | Чтение синтетического Markdown | PASS · независимо от активации | PASS |
 | DIST-01 из GitHub | [Подключение Git-каталога и установка](distribution.md) | BLOCKED · нет зеркала | BLOCKED · нет зеркала |
 | DIST-02, отдельный файл .md | [Действия Drive зависят от прав](https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt) | FAIL при загрузке экспорта, обновление BLOCKED | PASS · включая новый чат |
 | Исходный Markdown с YAML в Google Docs | Отдельная проверка коннектора | PASS · 40% → 95%, ID сохранён | Не проверялось |
