@@ -1,5 +1,9 @@
 # Изменения Editor
 
+## 16 декабря 2026 года · E04
+
+Добавлены [режим «Очеловечить»](skills/editor/references/modes/natural.md), [редакторские источники](skills/editor/references/core/sources.md) и [шесть проверок](tests/natural.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.5.
+
 ## 16 декабря 2026 года · E03
 
 Добавлены [написание и переписывание](skills/editor/references/modes/writing.md), [пять способов правки](skills/editor/references/modes/revision.md) и [проверки](tests/writing.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.4.
