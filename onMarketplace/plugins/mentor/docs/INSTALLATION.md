@@ -37,13 +37,13 @@
 
 В локальном Codex после обновления доверенной рабочей копии повторите шаг 3. Для чистой переустановки в тестовой среде удалите только локальную установку командой `codex plugin remove mentor@onov-marketplace` и повторите шаг 3. Не удаляйте папки Drive. [Локальная проверка](../tests/validation.md) подтверждает смену версии в кеше. Восстановление данных после переустановки требует отдельной проверки.
 
-В приватном зеркале `https://github.com/onmironov/marketplace.git` проверен тег `mentor-v0.10.0` на коммите `8f2f4b4`. [Проверка синхронизации](../tests/distribution.md) не включает установку из публичного каталога. Публичный доступ закрыт. [Настройки](CONFIGURATION.md) · [Руководство](USER_GUIDE.md)
+[Публичный каталог GitHub](https://github.com/onmironov/marketplace) распространяет пакет Codex. Для обычного чата ChatGPT нужен доступ к Mentor в каталоге плагинов. [Настройки](CONFIGURATION.md) · [Руководство](USER_GUIDE.md)
 
-## Установка MVP 0.10.2 из закрытого каталога
+## Установка MVP 0.10.2 из GitHub
 
-Для проверяющего с доступом GitHub по SSH. В отдельном окружении Codex с пустым CODEX_HOME убедитесь, что Git видит тег через `git ls-remote --tags git@github.com:onmironov/marketplace.git`. Вход через браузер сам по себе не даёт Git доступ к приватному проекту. Не используйте ключ публикации для установки.
+Установите Git и Codex CLI. В терминале выполните команды ниже. Для загрузки публичного каталога по HTTPS ключ SSH не нужен.
 
-1. Добавьте источник командой `codex plugin marketplace add git@github.com:onmironov/marketplace.git --ref mentor-v0.10.2`.
+1. Добавьте источник командой `codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref mentor-v0.10.2`.
 2. Выполните `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Источник каталога должен быть git с адресом GitHub, версия плагина 0.10.2, installed и enabled равны true. Локальный путь внутри полученного каталога ожидаем.
 3. Проверьте обновление закреплённого источника через `codex plugin marketplace upgrade onov-marketplace --json`. При том же теге ожидается тот же коммит. Это не проверка перехода на следующую версию.
 

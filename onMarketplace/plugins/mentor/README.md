@@ -1,6 +1,6 @@
 # Mentor 0.10.2
 
-**Приватный MVP** · `mentor-v0.10.2` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
+**MVP** · `mentor-v0.10.2` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
 
 Персональный наставник в обычном чате. Можно разобрать один вопрос, подготовиться к собеседованию или вместе составить план на несколько недель.
 
@@ -16,4 +16,4 @@ Mentor поддерживает изучение темы, объяснение,
 
 [Установка](docs/INSTALLATION.md) · [Настройки](docs/CONFIGURATION.md) · [Примеры и восстановление](docs/USER_GUIDE.md) · [Изменения](CHANGELOG.md)
 
-Приватная версия. [Архитектура](docs/ARCHITECTURE.md) · [Спецификация](docs/SPEC.md) · [Решения](docs/DECISIONS.md) · [План](docs/ROADMAP.md) · [Приёмка 0.10.0](tests/acceptance-0.10.0.md) · [MIT](LICENSE)
+[Архитектура](docs/ARCHITECTURE.md) · [Спецификация](docs/SPEC.md) · [Решения](docs/DECISIONS.md) · [План](docs/ROADMAP.md) · [Приёмка 0.10.0](tests/acceptance-0.10.0.md) · [MIT](LICENSE)

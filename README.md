@@ -1,12 +1,12 @@
 # ONOV Marketplace
 
-**[Mentor 0.10.2](onMarketplace/plugins/mentor/README.md) · приватный MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
+**[Mentor 0.10.2](onMarketplace/plugins/mentor/README.md) · MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
 
 ## Как начать занятие с Mentor
 
 ### 1. Установите Mentor в выбранном клиенте
 
-**ChatGPT.** Откройте **Plugins → Mentor** и нажмите **+**. Если Mentor уже есть в **Installed**, переходите к шагу 2. В личном аккаунте нужна доступная вам копия плагина. Доступ к приватному GitHub сам по себе не добавляет Mentor в обычный чат.
+**ChatGPT.** Откройте **Plugins → Mentor** и нажмите **+**. Если Mentor уже есть в **Installed**, переходите к шагу 2. В личном аккаунте нужна доступная вам копия плагина. Публикация репозитория на GitHub сама по себе не добавляет Mentor в обычный чат.
 
 <details>
 <summary>Для администратора ChatGPT · импорт из GitHub</summary>
@@ -19,10 +19,10 @@
 
 </details>
 
-**Codex на компьютере.** Для установки из [приватного GitHub](https://github.com/onmironov/marketplace) нужны Codex CLI и доступ к репозиторию по SSH. Выполните в терминале две команды по очереди.
+**Codex на компьютере.** Для установки с [GitHub](https://github.com/onmironov/marketplace) нужны Codex CLI и Git. Аккаунт GitHub и ключ SSH не требуются. Выполните в терминале две команды по очереди.
 
 ```sh
-codex plugin marketplace add git@github.com:onmironov/marketplace.git --ref mentor-v0.10.2
+codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref mentor-v0.10.2
 codex plugin add mentor@onov-marketplace
 ```
 
@@ -46,6 +46,6 @@ codex plugin add mentor@onov-marketplace
 
 Тег MVP — `mentor-v0.10.2`. [Объём выпуска и ограничения](onMarketplace/plugins/mentor/CHANGELOG.md). Предыдущий тег `mentor-v0.10.0` сохранён.
 
-Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Для закрытой проверки создан приватный репозиторий GitHub `onmironov/marketplace`. Публичный доступ требует отдельного решения владельца. Исходная версия ведётся в GitLab.
+Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Публичное зеркало [onmironov/marketplace](https://github.com/onmironov/marketplace) получает обновления из GitLab.
 
 [MIT](LICENSE) распространяется на собственные материалы проекта. Права на учебники, пользовательские файлы и сторонние сервисы остаются у их правообладателей.
