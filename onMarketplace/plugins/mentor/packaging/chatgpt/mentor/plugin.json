@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mentor",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Персональный наставник для занятий, проверки понимания и продолжения обучения в обычном чате.",
   "extensions": {
     "com.openai": {
