@@ -1,5 +1,9 @@
 # Изменения ONOV Marketplace
 
+## 16 декабря 2026 года · Mentor 0.10.0
+
+Тег mentor-v0.10.0 синхронизирован с приватным GitHub. [DIST-03](onMarketplace/plugins/mentor/tests/distribution.md) пройден.
+
 ## 16 декабря 2026 года · Доступ к зеркалу
 
 Настроено выключенное SSH-зеркало в пустой приватный репозиторий. [Проверка](onMarketplace/plugins/mentor/tests/distribution.md) передачи остаётся открытой.
