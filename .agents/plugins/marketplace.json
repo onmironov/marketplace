@@ -15,6 +15,18 @@
         "authentication": "ON_USE"
       },
       "category": "Education & Research"
+    },
+    {
+      "name": "editor",
+      "source": {
+        "source": "local",
+        "path": "./onMarketplace/plugins/editor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }
