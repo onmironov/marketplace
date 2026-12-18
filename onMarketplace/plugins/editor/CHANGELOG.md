@@ -1,5 +1,9 @@
 # Изменения Editor
 
+## 18 декабря 2026 года · E11
+
+Добавлены [быстрый старт](README.md), [установка](docs/INSTALLATION.md), [руководство](docs/USER_GUIDE.md), копия MIT и [сводная приёмка](tests/acceptance.md). Инструкции Codex 0.1.0 и личной сборки ChatGPT 0.1.13 прежние.
+
 ## 18 декабря 2026 года · E10
 
 Добавлены [правила для копий и точечных правок Google Docs](skills/editor/references/storage/documents.md) и [сценарии A08–A09](tests/documents.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.13.
