@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "editor",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Редактирует и сокращает текст, исправляет ошибки и помогает написать черновик по тезисам.",
   "extensions": {
     "com.openai": {

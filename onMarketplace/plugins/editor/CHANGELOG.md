@@ -1,5 +1,9 @@
 # Изменения Editor
 
+## 18 декабря 2026 года · E10
+
+Добавлены [правила для копий и точечных правок Google Docs](skills/editor/references/storage/documents.md) и [сценарии A08–A09](tests/documents.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.13.
+
 ## 17 декабря 2026 года · E09
 
 Добавлены [правила необязательного хранения](skills/editor/references/storage/drive.md), пять шаблонов Markdown с YAML и [проверки](tests/storage.md). Обновлены локальная сборка Codex 0.1.0 и личный ChatGPT 0.1.12.
