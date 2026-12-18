@@ -8,6 +8,8 @@
 
 **Codex.** В терминале добавьте каталог из [GitHub](https://github.com/onmironov/marketplace) и установите Editor. В этой версии каталога есть оба плагина.
 
+Если у вас уже установлен Mentor из GitHub, сначала [проверьте источник и переключите старый тег](onMarketplace/plugins/editor/docs/INSTALLATION.md#обновление-с-тега-mentor). Если оба плагина уже есть в каталоге, выполните только вторую команду.
+
 ```sh
 codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref editor-v0.1.0
 codex plugin add editor@onov-marketplace
