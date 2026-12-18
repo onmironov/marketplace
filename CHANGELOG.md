@@ -1,8 +1,8 @@
 # Изменения ONOV Marketplace
 
-## 16 декабря 2026 года · Editor 0.1.0
+## 18 декабря 2026 года · Editor 0.1.0
 
-В каталог добавлен [Editor](onMarketplace/plugins/editor/README.md) для правки текста и подготовки черновиков без Google Drive. [Проверка установки](onMarketplace/plugins/editor/tests/install.md) охватывает локальный каталог Codex и личную версию ChatGPT.
+В каталоге `editor-v0.1.0` доступны [Editor](onMarketplace/plugins/editor/README.md) с 14 режимами работы с текстом и прежний Mentor 0.10.3. Для правки вставленного текста не нужен Google Drive. [Проверка установки](onMarketplace/plugins/editor/tests/distribution.md).
 
 ## 16 декабря 2026 года · Mentor 0.10.3
 

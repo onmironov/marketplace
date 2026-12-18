@@ -1,8 +1,18 @@
-# Установка Editor до публикации
+# Установка Editor 0.1.0
 
-Используйте копию ветки с Editor. Проверить наличие пакета можно по записи editor в файле .agents/plugins/marketplace.json в корне проекта. До проверки публичного зеркала установка из GitHub не подтверждена.
+## Codex из GitHub
 
-## Codex
+В терминале с Git и Codex CLI выполните по очереди.
+
+1. `codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref editor-v0.1.0`
+2. `codex plugin add editor@onov-marketplace`
+3. `codex plugin list -m onov-marketplace --json`
+
+Проверьте версию 0.1.0 и признаки installed и enabled. Выберите Editor в клиенте. Для установки Mentor из того же каталога выполните `codex plugin add mentor@onov-marketplace`.
+
+Если каталог уже подключён, проверьте его источник и тег через `codex plugin marketplace list --json`. В старом теге Mentor отсутствует Editor. Перед переключением сохраните прежний адрес и тег. Не заменяйте рабочую локальную копию без необходимости.
+
+## Codex из локальной копии
 
 1. Откройте терминал в корне проекта, где находится .agents. Для проверки с нуля выберите отдельный пустой CODEX_HOME.
 2. Добавьте локальный каталог командой `codex plugin marketplace add .`. Если уже подключена именно эта копия, пропустите шаг. При совпадении имён разных каталогов проверьте источник через `codex plugin marketplace list --json`.
@@ -10,6 +20,10 @@
 4. Выполните `codex plugin list -m onov-marketplace --json`. У Editor 0.1.0 должны быть включены installed и enabled. В клиенте выберите навык Editor из нужного каталога.
 
 ## ChatGPT
+
+В рабочем пространстве с импортом плагинов администратор может выбрать Import marketplace и указать репозиторий `https://github.com/onmironov/marketplace`, корень каталога и тег `editor-v0.1.0`. Проверьте доступ к Editor в Plugins. Это отдельная проверка от личной установки.
+
+Для личной установки возьмите файлы из папки onMarketplace/plugins/editor в [снимке выпуска](https://github.com/onmironov/marketplace/tree/editor-v0.1.0/onMarketplace/plugins/editor).
 
 1. Если личный Editor уже доступен в Plugins, выберите его. Для этой проверки использована личная версия 0.1.14.
 2. Если его нет и доступен Plugin Creator, подготовьте ZIP. Создайте пустую папку editor вне репозитория. Скопируйте в неё [plugin.json](../packaging/chatgpt/editor/plugin.json), [LICENSE](../LICENSE) и целиком [skills](../skills/). Упакуйте эту папку так, чтобы манифест находился по пути editor/plugin.json.

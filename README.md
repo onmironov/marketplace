@@ -1,6 +1,25 @@
 # ONOV Marketplace
 
+**[Editor 0.1.0](onMarketplace/plugins/editor/README.md) · MVP.** Редактор для ChatGPT и Codex помогает написать, сократить, перевести и проверить текст. Для работы в чате Google Drive не нужен.
+
 **[Mentor 0.10.3](onMarketplace/plugins/mentor/README.md) · MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
+
+## Как начать работу с Editor
+
+**Codex.** В терминале добавьте каталог из [GitHub](https://github.com/onmironov/marketplace) и установите Editor. В этой версии каталога есть оба плагина.
+
+```sh
+codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref editor-v0.1.0
+codex plugin add editor@onov-marketplace
+```
+
+**ChatGPT.** В разделе Plugins выберите Editor, если он доступен в вашем аккаунте. Для импорта администратором используйте адрес репозитория и тег `editor-v0.1.0`. Для личного аккаунта есть [инструкция по установке](onMarketplace/plugins/editor/docs/INSTALLATION.md).
+
+Выберите Editor и отправьте текст.
+
+> Сократи для коллег. «Сообщаем, что в случае получения оплаты до 12 мая мы планируем осуществить отправку 18 коробок 14 мая».
+
+[14 режимов правки](onMarketplace/plugins/editor/docs/USER_GUIDE.md) · [Проверка выпуска](onMarketplace/plugins/editor/tests/distribution.md)
 
 ## Как начать занятие с Mentor
 
@@ -44,7 +63,7 @@ codex plugin add mentor@onov-marketplace
 
 ## Статус распространения
 
-Тег MVP — `mentor-v0.10.3`. [Объём выпуска и ограничения](onMarketplace/plugins/mentor/CHANGELOG.md). Предыдущие версии доступны по своим тегам.
+Тег `editor-v0.1.0` содержит Editor и Mentor. Тег `mentor-v0.10.3` сохраняет прежний каталог только с Mentor. Если каталог с обоими плагинами уже подключён, для добавления Mentor достаточно второй команды из его инструкции.
 
 Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Публичное зеркало [onmironov/marketplace](https://github.com/onmironov/marketplace) получает обновления из GitLab.
 
