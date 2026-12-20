@@ -25,6 +25,8 @@ codex plugin add editor@onov-marketplace
 
 ## Как начать занятие с Mentor
 
+**Без Google Drive.** [Скачайте гостевой ZIP Mentor 0.10.3-guest.2](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.3-guest.2.zip). В браузере откройте **Plugins → Add ZIP file**, если этот пункт доступен, и выберите архив без распаковки. [Установка и ограничения](onMarketplace/plugins/mentor/docs/INSTALLATION.md#гостевая-сборка-без-google-drive). Импорт на Go пока не подтверждён.
+
 ### 1. Установите Mentor в выбранном клиенте
 
 **ChatGPT.** Откройте **Plugins → Mentor** и нажмите **+**. Если Mentor уже есть в **Installed**, переходите к шагу 2. В личном аккаунте нужна доступная вам копия плагина. Публикация репозитория на GitHub сама по себе не добавляет Mentor в обычный чат.

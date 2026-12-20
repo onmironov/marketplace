@@ -1,5 +1,7 @@
 # Mentor 0.10.3
 
+[Скачать гостевую сборку для ChatGPT без Google Drive](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.3-guest.2.zip) · [Как установить ZIP](docs/INSTALLATION.md#гостевая-сборка-без-google-drive)
+
 **MVP** · `mentor-v0.10.3` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
 
 Персональный наставник в обычном чате. Можно разобрать один вопрос, подготовиться к собеседованию или вместе составить план на несколько недель.
