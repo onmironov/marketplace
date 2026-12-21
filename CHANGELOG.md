@@ -1,5 +1,9 @@
 # Изменения ONOV Marketplace
 
+## 20 декабря 2026 года · Mentor 0.10.4
+
+Google Drive необязателен. Добавлены [установка каталога без ZIP](README.md#как-установить-каталог-без-zip) и переносимый итог занятия.
+
 ## 18 декабря 2026 года · Editor 0.1.0
 
 В каталоге `editor-v0.1.0` доступны [Editor](onMarketplace/plugins/editor/README.md) с 14 режимами работы с текстом и прежний Mentor 0.10.3. Для правки вставленного текста не нужен Google Drive. [Проверка установки](onMarketplace/plugins/editor/tests/distribution.md).

@@ -2,20 +2,25 @@
 
 **[Editor 0.1.0](onMarketplace/plugins/editor/README.md) · MVP.** Редактор для ChatGPT и Codex помогает написать, сократить, перевести и проверить текст. Для работы в чате Google Drive не нужен.
 
-**[Mentor 0.10.3](onMarketplace/plugins/mentor/README.md) · MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
+**[Mentor 0.10.4](onMarketplace/plugins/mentor/README.md) · MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
 
-## Как начать работу с Editor
+## Как установить каталог без ZIP
 
-**Codex.** В терминале добавьте каталог из [GitHub](https://github.com/onmironov/marketplace) и установите Editor. В этой версии каталога есть оба плагина.
-
-Если у вас уже установлен Mentor из GitHub, сначала [проверьте источник и переключите старый тег](onMarketplace/plugins/editor/docs/INSTALLATION.md#обновление-с-тега-mentor). Если оба плагина уже есть в каталоге, выполните только вторую команду.
+**Codex.** Если ONOV Marketplace ещё не подключён, выполните в терминале первую команду один раз. Следующие две устанавливают выбранные плагины независимо друг от друга.
 
 ```sh
-codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref editor-v0.1.0
+codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref master
+codex plugin add mentor@onov-marketplace
 codex plugin add editor@onov-marketplace
 ```
 
-**ChatGPT.** В разделе Plugins выберите Editor, если он доступен в вашем аккаунте. Для импорта администратором используйте адрес репозитория и тег `editor-v0.1.0`. Для личного аккаунта есть [инструкция по установке](onMarketplace/plugins/editor/docs/INSTALLATION.md).
+Для проверки выполните `codex plugin list -m onov-marketplace --json`. Если уже подключён старый тег или локальная папка, [проверьте источник](onMarketplace/plugins/mentor/docs/INSTALLATION.md#смена-источника-в-codex) перед изменениями.
+
+**Личный ChatGPT, включая Go.** Если плагин доступен в [Plugins](https://chatgpt.com/plugins), выберите его и нажмите Install. OpenAI описывает [импорт каталога из GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github) для администраторов рабочих пространств. Установка в Codex не добавляет каталог в обычный чат. Для личного аккаунта есть [импорт копии плагина через ZIP](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt), если эта возможность доступна.
+
+## Как начать работу с Editor
+
+**ChatGPT.** В разделе Plugins выберите Editor, если он доступен в вашем аккаунте. Для импорта администратором используйте адрес репозитория и ветку `master`. Для личного аккаунта есть [инструкция по установке](onMarketplace/plugins/editor/docs/INSTALLATION.md).
 
 Выберите Editor и отправьте текст.
 
@@ -25,7 +30,7 @@ codex plugin add editor@onov-marketplace
 
 ## Как начать занятие с Mentor
 
-**Без Google Drive.** [Скачайте гостевой ZIP Mentor 0.10.3-guest.2](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.3-guest.2.zip). В браузере откройте **Plugins → Add ZIP file**, если этот пункт доступен, и выберите архив без распаковки. [Установка и ограничения](onMarketplace/plugins/mentor/docs/INSTALLATION.md#гостевая-сборка-без-google-drive). Импорт на Go пока не подтверждён.
+**Без Google Drive.** В Mentor 0.10.4 подключение необязательно. Укажите тему и время. На паузе скопируйте итог, чтобы продолжить позже. [Скачать ZIP 0.10.4](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) · [Вариант совсем без зависимости Drive](onMarketplace/plugins/mentor/docs/INSTALLATION.md#гостевая-сборка-без-google-drive). Импорт на Go пока не подтверждён.
 
 ### 1. Установите Mentor в выбранном клиенте
 
@@ -35,23 +40,16 @@ codex plugin add editor@onov-marketplace
 <summary>Для администратора ChatGPT · импорт из GitHub</summary>
 
 1. Откройте **Admin → Plugins → Add → Import marketplace**.
-2. В **Source** укажите `https://github.com/onmironov/marketplace`. Оставьте **Path** пустым, в **Branch, tag, or commit** введите `mentor-v0.10.3`.
+2. В **Source** укажите `https://github.com/onmironov/marketplace`. Оставьте **Path** пустым, в **Branch, tag, or commit** введите `master`.
 3. Нажмите **Import marketplace** и авторизуйте GitHub с правом чтения репозитория. Проверьте доступ команды к Mentor и Google Drive.
 
 [Инструкция OpenAI по импорту из GitHub](https://learn.chatgpt.com/docs/enterprise/plugin-management).
 
 </details>
 
-**Codex на компьютере.** Для установки с [GitHub](https://github.com/onmironov/marketplace) нужны Codex CLI и Git. Аккаунт GitHub и ключ SSH не требуются. Выполните в терминале две команды по очереди.
+**Codex.** Используйте команды в начале страницы. Нужны Codex CLI и Git. [Справка по каталогам Codex](https://developers.openai.com/plugins/build/plugins).
 
-```sh
-codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref mentor-v0.10.3
-codex plugin add mentor@onov-marketplace
-```
-
-Начните новый сеанс Codex, чтобы он загрузил плагин. [Справка по каталогам Codex](https://developers.openai.com/plugins/build/plugins).
-
-### 2. Подключите Google Drive
+### 2. По желанию подключите Google Drive
 
 В том же аккаунте ChatGPT откройте **Settings → Plugins → Google Drive → Connect**. Выберите свой аккаунт Google и подтвердите запрошенный доступ. Если Drive уже подключён, проверьте выбранный аккаунт. [Справка по подключению](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt).
 
@@ -59,15 +57,15 @@ codex plugin add mentor@onov-marketplace
 
 Выберите Mentor в чате и отправьте сообщение.
 
-> У меня 15 минут. Хочу разобраться в дробях. Начни с одного простого вопроса и сохрани мой прогресс на Google Drive.
+> У меня 15 минут. Хочу разобраться в дробях. Начни с одного простого вопроса.
 
-При первом сохранении выберите или создайте профиль и подтвердите создание папок, если Mentor об этом попросит. Для занятия без сохранения пропустите шаг 2 и замените последнюю фразу на «Я гость, начнём без Drive».
+Для сохранения попросите «Сохрани мой прогресс на Google Drive». Выберите или создайте профиль и подтвердите создание папок, если Mentor об этом попросит. Чтобы исключить любые обращения к Drive, скажите «Я гость, без Drive».
 
 [Установка и обновление](onMarketplace/plugins/mentor/docs/INSTALLATION.md) · [Руководство](onMarketplace/plugins/mentor/docs/USER_GUIDE.md) · [Готовность к v1.0](onMarketplace/plugins/mentor/tests/release-readiness.md) · [Изменения](CHANGELOG.md)
 
 ## Статус распространения
 
-Тег `editor-v0.1.0` содержит Editor и Mentor. Тег `mentor-v0.10.3` сохраняет прежний каталог только с Mentor. Если каталог с обоими плагинами уже подключён, для добавления Mentor достаточно второй команды из его инструкции.
+Ветка `master` содержит Mentor 0.10.4 и Editor 0.1.0. В теге `editor-v0.1.0` остаётся Mentor 0.10.3. Тег `mentor-v0.10.3` сохраняет прежний каталог только с Mentor.
 
 Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Публичное зеркало [onmironov/marketplace](https://github.com/onmironov/marketplace) получает обновления из GitLab.
 

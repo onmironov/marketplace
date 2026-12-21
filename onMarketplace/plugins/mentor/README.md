@@ -1,15 +1,15 @@
-# Mentor 0.10.3
+# Mentor 0.10.4
 
-[Скачать гостевую сборку для ChatGPT без Google Drive](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.3-guest.2.zip) · [Как установить ZIP](docs/INSTALLATION.md#гостевая-сборка-без-google-drive)
+[Скачать Mentor 0.10.4 для ChatGPT](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) · [Установка и отдельный гостевой ZIP](docs/INSTALLATION.md)
 
-**MVP** · `mentor-v0.10.3` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
+**MVP** · `master` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
 
 Персональный наставник в обычном чате. Можно разобрать один вопрос, подготовиться к собеседованию или вместе составить план на несколько недель.
 
 ## Первое занятие
 
 1. В ChatGPT откройте **Plugins → Mentor → +**. Для установки в Codex или импорта в рабочую область ChatGPT следуйте [инструкции по установке из GitHub](https://github.com/onmironov/marketplace#как-начать-занятие-с-mentor).
-2. Откройте **Settings → Plugins → Google Drive → Connect** в ChatGPT, выберите аккаунт Google и подтвердите доступ.
+2. Только для сохранения на Drive откройте **Settings → Plugins → Google Drive → Connect** в ChatGPT, выберите аккаунт Google и подтвердите доступ.
 3. Выберите Mentor в чате и укажите тему и время занятия.
 
 Скажите «У меня 20 минут. Помоги научиться отличать проценты от процентных пунктов». Для пробного занятия добавьте «Я гость, без Drive». Сохранение для постоянного ученика начинается после выбора профиля и согласования недостающей структуры.

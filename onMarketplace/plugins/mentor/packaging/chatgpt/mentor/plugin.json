@@ -1,15 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mentor",
-  "version": "0.10.3",
+  "version": "0.10.4",
   "description": "Персональный наставник для занятий, проверки понимания и продолжения обучения в обычном чате.",
   "extensions": {
     "com.openai": {
       "apps": "./.app.json",
       "interface": {
+        "developerName": "onmironov",
         "displayName": "Mentor",
         "shortDescription": "Наставник для занятий",
-        "longDescription": "Помогает освоить тему через короткие объяснения и самостоятельные задания. Сохраняет согласованный прогресс в Google Docs на вашем Google Drive. Есть гостевой режим.",
+        "longDescription": "Проводит занятия без Google Drive и выдаёт итог для продолжения. С подключённым Drive может сохранять согласованный прогресс в Google Docs.",
         "category": "Education & Research",
         "defaultPrompt": "Хочу за 15 минут разобраться в дробях."
       }
