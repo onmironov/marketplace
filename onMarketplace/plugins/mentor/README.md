@@ -1,6 +1,6 @@
-# Mentor 0.10.4
+# Mentor 0.10.5
 
-[Скачать Mentor 0.10.4](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) · [Скачать гостевой Mentor без Drive](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4-guest.1.zip) · [Как установить один из вариантов](docs/INSTALLATION.md)
+[Скачать Mentor 0.10.5](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5.zip) · [Скачать гостевой Mentor без Drive](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5-guest.1.zip) · [Как установить один из вариантов](docs/INSTALLATION.md)
 
 **MVP** · `master` · [Ограничения выпуска](CHANGELOG.md) · [Готовность к v1.0](tests/release-readiness.md)
 

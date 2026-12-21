@@ -2,7 +2,7 @@
 
 Editor помогает написать, отредактировать, перевести и проверить текст. По умолчанию он возвращает готовую стандартную редакцию на языке исходника.
 
-[Скачать Editor 0.1.14 для ChatGPT](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.14.zip) · [Установка в ChatGPT и Codex](docs/INSTALLATION.md) · [14 режимов с примерами](docs/USER_GUIDE.md)
+[Скачать Editor 0.1.15 для ChatGPT](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.15.zip) · [Установка в ChatGPT и Codex](docs/INSTALLATION.md) · [14 режимов с примерами](docs/USER_GUIDE.md)
 
 ## Первая правка без Google Drive
 
@@ -22,6 +22,6 @@ Editor помогает написать, отредактировать, пер
 
 ## Статус
 
-Пакет [Editor 0.1.0 на GitHub](https://github.com/onmironov/marketplace/tree/editor-v0.1.0) и личная сборка ChatGPT 0.1.14 используют одни инструкции. Публикация каталога не добавляет плагин в личный ChatGPT и не даёт прав на документы. [Проверка выпуска](tests/distribution.md).
+Для установки из ветки master и ZIP используется Editor 0.1.15. Публикация каталога не добавляет плагин в личный ChatGPT и не даёт прав на документы. [Проверка выпуска](tests/distribution.md).
 
 [Проверки и ограничения](tests/acceptance.md) · [Спецификация](docs/SPEC.md) · [Решения](docs/DECISIONS.md) · [Изменения](CHANGELOG.md) · [Лицензия MIT](LICENSE)

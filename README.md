@@ -4,11 +4,13 @@
 
 Выберите Editor и **один** вариант Mentor. Если Google Drive недоступен, начните с гостевого Mentor.
 
+При ошибке Developer Name или Long Description скачайте свежий файл из таблицы. Проверьте номер версии перед импортом. Старые ZIP в истории репозитория не обновляются.
+
 | Скачать ZIP | Для чего |
 |---|---|
-| [Editor 0.1.14](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.14.zip) | Правка, перевод и проверка текста без обязательного подключения Drive |
-| [Mentor 0.10.4 · гостевой](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4-guest.1.zip) | Занятия без зависимости от Drive. Итог можно скопировать и продолжить позже |
-| [Mentor 0.10.4 · основной](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) | Занятия в чате и сохранение прогресса при подключённом Drive |
+| [Editor 0.1.15](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.15.zip) | Правка, перевод и проверка текста без обязательного подключения Drive |
+| [Mentor 0.10.5-guest.1 · гостевой](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5-guest.1.zip) | Занятия без зависимости от Drive. Итог можно скопировать и продолжить позже |
+| [Mentor 0.10.5 · основной](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5.zip) | Занятия в чате и сохранение прогресса при подключённом Drive |
 
 1. Скачайте нужные ZIP по ссылкам в таблице. Оставьте их упакованными. Кнопка GitHub **Code → Download ZIP** скачивает весь репозиторий, для импорта нужен отдельный плагин.
 2. Откройте [Plugins в браузере](https://chatgpt.com/plugins), выберите **Add ZIP file** и загрузите один архив. Повторите для второго плагина.
@@ -16,7 +18,7 @@
 
 Если **Add ZIP file** отсутствует, импорт в этом аккаунте не подтверждён. Установка на Free и Go требует проверки. Оба варианта Mentor имеют идентификатор `mentor`. Перед заменой проверьте, какую копию предлагает обновить клиент. [Личные копии не обновляются автоматически](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
 
-[Руководство Mentor](onMarketplace/plugins/mentor/README.md) · [Руководство Editor](onMarketplace/plugins/editor/README.md). Для Codex версия Editor обозначена 0.1.0. Инструкции совпадают с ZIP 0.1.14.
+[Руководство Mentor](onMarketplace/plugins/mentor/README.md) · [Руководство Editor](onMarketplace/plugins/editor/README.md). В ветке `master` и ZIP версия Editor совпадает.
 
 ## Как установить каталог без ZIP
 
@@ -44,7 +46,7 @@ codex plugin add editor@onov-marketplace
 
 ## Как начать занятие с Mentor
 
-**Без Google Drive.** В Mentor 0.10.4 подключение необязательно. Укажите тему и время. На паузе скопируйте итог, чтобы продолжить позже. [Скачать ZIP 0.10.4](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) · [Вариант совсем без зависимости Drive](onMarketplace/plugins/mentor/docs/INSTALLATION.md#гостевая-сборка-без-google-drive). Импорт на Go пока не подтверждён.
+**Без Google Drive.** В Mentor 0.10.5 подключение необязательно. Укажите тему и время. На паузе скопируйте итог, чтобы продолжить позже. [Скачать ZIP 0.10.5](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5.zip) · [Вариант совсем без зависимости Drive](onMarketplace/plugins/mentor/docs/INSTALLATION.md#гостевая-сборка-без-google-drive). Импорт на Go пока не подтверждён.
 
 ### 1. Установите Mentor в выбранном клиенте
 
@@ -79,7 +81,7 @@ codex plugin add editor@onov-marketplace
 
 ## Статус распространения
 
-Ветка `master` содержит Mentor 0.10.4 и Editor 0.1.0. В теге `editor-v0.1.0` остаётся Mentor 0.10.3. Тег `mentor-v0.10.3` сохраняет прежний каталог только с Mentor.
+Ветка `master` содержит Mentor 0.10.5 и Editor 0.1.15. В теге `editor-v0.1.0` остаётся Mentor 0.10.3. Тег `mentor-v0.10.3` сохраняет прежний каталог только с Mentor.
 
 Локальный каталог Codex описан в [marketplace.json](.agents/plugins/marketplace.json). Публичное зеркало [onmironov/marketplace](https://github.com/onmironov/marketplace) получает обновления из GitLab.
 

@@ -1,14 +1,14 @@
-# Установка Editor 0.1.0
+# Установка Editor 0.1.15
 
 ## Codex из GitHub
 
 В терминале с Git и Codex CLI выполните по очереди.
 
-1. `codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref editor-v0.1.0`
+1. `codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref master`
 2. `codex plugin add editor@onov-marketplace`
 3. `codex plugin list -m onov-marketplace --json`
 
-Проверьте версию 0.1.0 и признаки installed и enabled. Выберите Editor в клиенте. Для установки Mentor из того же каталога выполните `codex plugin add mentor@onov-marketplace`.
+Проверьте версию 0.1.15 и признаки installed и enabled. Выберите Editor в клиенте. Для установки Mentor из того же каталога выполните `codex plugin add mentor@onov-marketplace`.
 
 ## Обновление с тега Mentor
 
@@ -22,11 +22,11 @@
 1. Откройте терминал в корне проекта, где находится .agents. Для проверки с нуля выберите отдельный пустой CODEX_HOME.
 2. Добавьте локальный каталог командой `codex plugin marketplace add .`. Если уже подключена именно эта копия, пропустите шаг. При совпадении имён разных каталогов проверьте источник через `codex plugin marketplace list --json`.
 3. Выполните `codex plugin add editor@onov-marketplace`. Mentor устанавливается отдельно и для правки не требуется.
-4. Выполните `codex plugin list -m onov-marketplace --json`. У Editor 0.1.0 должны быть включены installed и enabled. В клиенте выберите навык Editor из нужного каталога.
+4. Выполните `codex plugin list -m onov-marketplace --json`. У Editor 0.1.15 должны быть включены installed и enabled. В клиенте выберите навык Editor из нужного каталога.
 
 ## ChatGPT
 
-1. Если Editor 0.1.14 уже доступен в личных плагинах, выберите его. Для первой установки [скачайте Editor 0.1.14](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.14.zip) без распаковки.
+1. Если Editor 0.1.15 уже доступен в личных плагинах, выберите его. Для первой установки [скачайте Editor 0.1.15](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.15.zip) без распаковки.
 2. В браузере откройте [Plugins](https://chatgpt.com/plugins), выберите **Add ZIP file** и укажите скачанный файл. Если пункта нет, проверьте доступность импорта в своём аккаунте. Прикрепление к сообщению не устанавливает плагин.
 3. Выберите Editor и попробуйте правку ниже. Для вставленного текста Drive не нужен. Импортированная копия не получает обновления автоматически.
 

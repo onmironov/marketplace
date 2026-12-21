@@ -1,13 +1,18 @@
 {
   "name": "editor",
-  "version": "0.1.0",
+  "version": "0.1.15",
   "description": "Редактирует и сокращает текст, исправляет ошибки и помогает написать черновик по тезисам.",
+  "author": { "name": "onmironov", "url": "https://github.com/onmironov" },
+  "license": "MIT",
+  "repository": "https://github.com/onmironov/marketplace",
   "skills": "./skills/",
   "interface": {
+    "developerName": "onmironov",
     "displayName": "Editor",
     "shortDescription": "Редактор текстов",
     "longDescription": "Помогает ясно выразить мысль, сохраняя факты и авторский тон. По умолчанию возвращает готовый текст без пояснений. Для вставленного текста не нужен Google Drive.",
     "category": "Productivity",
+    "capabilities": [],
     "defaultPrompt": "Помоги отредактировать мой текст. Сохрани факты и тон."
   }
 }

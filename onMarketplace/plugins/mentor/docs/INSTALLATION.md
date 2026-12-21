@@ -1,10 +1,10 @@
-# Установка Mentor 0.10.4
+# Установка Mentor 0.10.5
 
-В [Plugins](https://chatgpt.com/plugins) установите Mentor, если он доступен. Для импорта личной копии на сайте ChatGPT используйте **Add ZIP file** и [ZIP 0.10.4](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip), если клиент предлагает импорт. В этой версии подключение Google Drive необязательно. Копии из ZIP не получают обновления автоматически. Импорт на Go не подтверждён.
+В [Plugins](https://chatgpt.com/plugins) установите Mentor, если он доступен. Для импорта личной копии на сайте ChatGPT используйте **Add ZIP file** и [ZIP 0.10.5](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5.zip), если клиент предлагает импорт. В этой версии подключение Google Drive необязательно. Копии из ZIP не получают обновления автоматически. Импорт на Go не подтверждён.
 
 ## Гостевая сборка без Google Drive
 
-1. [Скачайте Mentor 0.10.4-guest.1](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4-guest.1.zip). Оставьте архив в формате ZIP. В него входят те же инструкции, что в основной версии 0.10.4, без объявления приложения Google Drive.
+1. [Скачайте Mentor 0.10.5-guest.1](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.5-guest.1.zip). Оставьте архив в формате ZIP. В него входят те же инструкции, что в основной версии 0.10.5, без объявления приложения Google Drive.
 2. Откройте [Plugins](https://chatgpt.com/plugins) в браузере. Если доступен пункт **Add ZIP file**, выберите архив. Если пункта нет, импорт этим способом для текущего аккаунта недоступен.
 3. Выберите **Mentor (гостевой)** и напишите «Я гость. Без Google Drive. Хочу за 15 минут разобраться в дробях».
 
@@ -12,7 +12,7 @@
 
 ## Условия для ученика
 
-1. В ChatGPT установите Mentor из личного каталога. Для проверки выберите версию 0.10.4.
+1. В ChatGPT установите Mentor из личного каталога. Для проверки выберите версию 0.10.5.
 2. Для постоянного сохранения подключите Google Drive. Без него сразу задайте тему.
 
 В обычном чате можно начать со слов «Хочу за 15 минут разобраться в дробях». Для продолжения попросите вернуться к занятию. Гостевой урок не записывается. При сохранении Mentor уточняет профиль и согласует создание недостающих папок. Локальная папка проекта и Plugin Creator ученику не нужны.
@@ -23,7 +23,7 @@
 
 1. В корне доверенной рабочей копии проверьте наличие `.agents/plugins/marketplace.json` и папки `onMarketplace/plugins/mentor/`. Выполните `codex plugin marketplace list`. Если имя onov-marketplace уже занято другим источником, сначала уточните его происхождение.
 2. Если каталога ещё нет, выполните `codex plugin marketplace add .` из этого корня. Проверьте зарегистрированный путь через `codex plugin marketplace list`.
-3. Установите пакет командой `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Ожидается запись mentor версии 0.10.4 с признаками installed и enabled, оба равны true. Локальная сборка и личный плагин в аккаунте устанавливаются независимо.
+3. Установите пакет командой `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Ожидается запись mentor версии 0.10.5 с признаками installed и enabled, оба равны true. Локальная сборка и личный плагин в аккаунте устанавливаются независимо.
 4. Откройте новый локальный диалог. Если каталог не обновился, перезапустите приложение после сохранения работы. В разделе Plugins проверьте источник ONOV Marketplace и состояние Mentor. При установке через интерфейс выберите Mentor в этом источнике и нажмите «+», если плагин ещё не установлен.
 5. В новом чате ChatGPT и отдельно в новой задаче Codex явно выберите Mentor. Для гостевой пробы попросите «Без Drive начни занятие по дробям на 15 минут». Ожидается один вопрос без записи данных.
 
@@ -49,7 +49,7 @@
 
 [Публичный каталог GitHub](https://github.com/onmironov/marketplace) распространяет пакет Codex. Для обычного чата ChatGPT нужен доступ к Mentor в каталоге плагинов. [Настройки](CONFIGURATION.md) · [Руководство](USER_GUIDE.md)
 
-## Установка MVP 0.10.4 из GitHub
+## Установка MVP 0.10.5 из GitHub
 
 ### Смена источника в Codex
 
@@ -60,7 +60,7 @@
 Установите Git и Codex CLI. В терминале выполните команды ниже. Для загрузки публичного каталога по HTTPS ключ SSH не нужен.
 
 1. Добавьте источник командой `codex plugin marketplace add https://github.com/onmironov/marketplace.git --ref master`.
-2. Выполните `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Источник каталога должен быть git с адресом GitHub, версия плагина 0.10.4, installed и enabled равны true. Локальный путь внутри полученного каталога ожидаем.
+2. Выполните `codex plugin add mentor@onov-marketplace`. Проверьте `codex plugin list -m onov-marketplace --json`. Источник каталога должен быть git с адресом GitHub, версия плагина 0.10.5, installed и enabled равны true. Локальный путь внутри полученного каталога ожидаем.
 3. Проверьте обновление закреплённого источника через `codex plugin marketplace upgrade onov-marketplace --json`. Ветка master обновляется. После обновления повторите установку плагина и проверьте версию.
 
 [Результаты приёмки](../tests/acceptance-0.10.0.md) разделяют установку в Codex и поведение личного плагина в обычном ChatGPT. В кеше исходного тега ссылки на корневую лицензию и правила работают только из полной копии каталога.
