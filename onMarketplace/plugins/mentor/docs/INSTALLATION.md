@@ -4,7 +4,7 @@
 
 ## Гостевая сборка без Google Drive
 
-1. [Скачайте Mentor 0.10.3-guest.2](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.3-guest.2.zip). Оставьте архив в формате ZIP.
+1. [Скачайте Mentor 0.10.4-guest.1](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4-guest.1.zip). Оставьте архив в формате ZIP. В него входят те же инструкции, что в основной версии 0.10.4, без объявления приложения Google Drive.
 2. Откройте [Plugins](https://chatgpt.com/plugins) в браузере. Если доступен пункт **Add ZIP file**, выберите архив. Если пункта нет, импорт этим способом для текущего аккаунта недоступен.
 3. Выберите **Mentor (гостевой)** и напишите «Я гость. Без Google Drive. Хочу за 15 минут разобраться в дробях».
 

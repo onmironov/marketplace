@@ -6,6 +6,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
+        "developerName": "onmironov",
         "displayName": "Editor",
         "shortDescription": "Редактор текстов",
         "longDescription": "Помогает ясно выразить мысль, сохраняя факты и авторский тон. По умолчанию возвращает готовый текст без пояснений. Для вставленного текста не нужен Google Drive.",

@@ -2,7 +2,7 @@
 
 Editor помогает написать, отредактировать, перевести и проверить текст. По умолчанию он возвращает готовую стандартную редакцию на языке исходника.
 
-[Установка в ChatGPT и Codex](docs/INSTALLATION.md) · [14 режимов с примерами](docs/USER_GUIDE.md)
+[Скачать Editor 0.1.14 для ChatGPT](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.14.zip) · [Установка в ChatGPT и Codex](docs/INSTALLATION.md) · [14 режимов с примерами](docs/USER_GUIDE.md)
 
 ## Первая правка без Google Drive
 

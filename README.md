@@ -1,8 +1,22 @@
 # ONOV Marketplace
 
-**[Editor 0.1.0](onMarketplace/plugins/editor/README.md) · MVP.** Редактор для ChatGPT и Codex помогает написать, сократить, перевести и проверить текст. Для работы в чате Google Drive не нужен.
+## Скачать для личного ChatGPT
 
-**[Mentor 0.10.4](onMarketplace/plugins/mentor/README.md) · MVP.** Персональный наставник для ChatGPT и Codex помогает выбрать следующий шаг, проверить знания и вернуться к занятию после перерыва.
+Выберите Editor и **один** вариант Mentor. Если Google Drive недоступен, начните с гостевого Mentor.
+
+| Скачать ZIP | Для чего |
+|---|---|
+| [Editor 0.1.14](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/editor/packaging/chatgpt/Editor-0.1.14.zip) | Правка, перевод и проверка текста без обязательного подключения Drive |
+| [Mentor 0.10.4 · гостевой](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4-guest.1.zip) | Занятия без зависимости от Drive. Итог можно скопировать и продолжить позже |
+| [Mentor 0.10.4 · основной](https://raw.githubusercontent.com/onmironov/marketplace/master/onMarketplace/plugins/mentor/packaging/chatgpt/Mentor-0.10.4.zip) | Занятия в чате и сохранение прогресса при подключённом Drive |
+
+1. Скачайте нужные ZIP по ссылкам в таблице. Оставьте их упакованными. Кнопка GitHub **Code → Download ZIP** скачивает весь репозиторий, для импорта нужен отдельный плагин.
+2. Откройте [Plugins в браузере](https://chatgpt.com/plugins), выберите **Add ZIP file** и загрузите один архив. Повторите для второго плагина.
+3. Выберите плагин в чате. Попробуйте «Хочу за 15 минут разобраться в дробях» для Mentor или «Сократи письмо, сохрани даты и суммы» для Editor.
+
+Если **Add ZIP file** отсутствует, импорт в этом аккаунте не подтверждён. Установка на Free и Go требует проверки. Оба варианта Mentor имеют идентификатор `mentor`. Перед заменой проверьте, какую копию предлагает обновить клиент. [Личные копии не обновляются автоматически](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
+
+[Руководство Mentor](onMarketplace/plugins/mentor/README.md) · [Руководство Editor](onMarketplace/plugins/editor/README.md). Для Codex версия Editor обозначена 0.1.0. Инструкции совпадают с ZIP 0.1.14.
 
 ## Как установить каталог без ZIP
 
